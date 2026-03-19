@@ -1,0 +1,2 @@
+# gitops-cockpit
+ArgoCD Repository
